@@ -1,6 +1,13 @@
 # Welcome to the myChess-Typescript wiki!
 <br>
 
+<div align="center">
+<a title="Ebel, Public domain, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Breaking_Point_1.png"><img width="256" alt="Breaking Point 1" src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Breaking_Point_1.png"></a>
+</div>
+<div align="center">
+Source: <a href="https://commons.wikimedia.org/wiki/File:Breaking_Point_1.png">ChessProgramming</a>
+</div>
+
 ## Foreword
 
 I have chosen to build this chess board with it's rules only by myself, all the logic of the functions being written beforehand on paper in a pseudo code manner - translated after - into code. <br>
