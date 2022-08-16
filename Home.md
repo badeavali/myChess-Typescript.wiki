@@ -1,3 +1,3 @@
-Welcome to the myChess-Typescript wiki!
-
 ~ Page under construction ~
+# Welcome to the myChess-Typescript wiki!
+
