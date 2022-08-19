@@ -13,6 +13,6 @@ Below is a diagram which roughly describes the architecture (overall communicati
 
 <div align="center" width="300" height="300">
 
-![overview](https://user-images.githubusercontent.com/94306030/185619471-465615a9-ba8b-4b7c-9e41-032813b86256.jpg {width=40px height=400px})
+![overview](https://user-images.githubusercontent.com/94306030/185619471-465615a9-ba8b-4b7c-9e41-032813b86256.jpg )
 
 </div>
