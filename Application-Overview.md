@@ -1,3 +1,5 @@
+# Introduction
+
 The whole application lives inside an express JS server. At the moment the html pages are statically served and only two routes exist.
 
 * /home
@@ -9,8 +11,8 @@ The main idea is that this application uses both communication protocols (statef
 
 Below is a diagram which roughly describes the architecture (overall communication and web entities) of this application.
 
-<div align="center">
+<div align="center" width="300" height="300">
 
-
+![overview](https://user-images.githubusercontent.com/94306030/185619471-465615a9-ba8b-4b7c-9e41-032813b86256.jpg)
 
 </div>
