@@ -10,5 +10,5 @@ The main idea is that this application uses both communication protocols (statef
 Below is a diagram which roughly describes the architecture (overall communication and web entities) of this application.
 
 <div align="center">
-![image](https://user-images.githubusercontent.com/94306030/185614674-0471e430-8e62-4243-8caf-200005ce02d1.png)
+![overview](https://user-images.githubusercontent.com/94306030/185615162-4ebb43db-fd19-4043-9038-bc37f58dd318.png)
 </div>
