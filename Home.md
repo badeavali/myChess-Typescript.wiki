@@ -18,7 +18,7 @@ This app and code could serve for other developers that wish to accomplish the s
 
 ## Table of contents
 <ol>
-   <li> <a href=""> Application Overview </a> </li>
+   <li> <a href="https://github.com/valioprea/myChess-Typescript/wiki/Application-Overview"> Application Overview </a> </li>
 </ol>
 
 
